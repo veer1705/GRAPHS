@@ -1,8 +1,9 @@
 # GRAPHS
-Introduction
+
+# Introduction
 A graph is a mathematical structure used to represent relationships between objects. It consists of two basic elements: vertices (nodes) and edges (connections). A graph is represented as G=(V,E), where V is the set of vertices and E is the set of edges. Graphs can be directed, undirected, or weighted. Important concepts in graph theory include degree, path, cycle, connected graph, and complete graph. Graphs are widely used in computer networks, social media, transportation, and route planning.
 
-1.Graphs
+# 1.Graphs
 Graphs are an important concept in Discrete Structures because they provide a mathematical way to represent relationships and connections between different objects. The article explains how graphs connect theoretical mathematics with practical applications in computer science. Real-world systems such as transportation networks, computer networks, social media platforms, and recommendation systems can be represented using graphs, making complex relationships easier to understand and analyze. The article begins by defining a graph as a collection of vertices and edges. Vertices represent objects or entities, while edges represent the relationships between them. It introduces important graph terminology, including degree, path, cycle, and connected components. Understanding these terms is necessary for describing the structure and behavior of different graphs.
 
 The article also discusses several types of graphs. An undirected graph represents relationships that work in both directions, while a directed graph contains edges with a specific direction. A weighted graph assigns numerical values to edges, such as distance, cost, or time. Simple graphs are also introduced as graphs without loops or multiple edges between the same pair of vertices. Another key topic is graph representation. Two common methods are adjacency matrices and adjacency lists. An adjacency matrix uses a table to show connections between vertices, whereas an adjacency list stores the neighboring vertices for each vertex. The choice of representation depends on the structure and requirements of the problem.
